@@ -1,0 +1,44 @@
+body{
+	background-color:#f1f8e9;
+	font-family: Arial, sans-serif;
+	color:#333333;
+	margin: 30px;
+}
+
+h1{
+	color:#33691e;
+	text-align: center;
+	font-zise: 32px;
+	background-color:#dcedc8;
+	padign: 20px;
+	border-radius: 10px;
+}
+
+h2{
+	color:#558b2f;
+	font-size:24px;
+}
+
+p{
+	color:#333333;
+	font-size: 16px;
+}
+
+ul{
+	background-color: #ffffff;
+	margin-bottom: 10px;
+}
+
+li{
+	color:#354b32;
+	margin-bottom: 10px;
+}
+
+hr{
+	border:1px solid #8bc43a;
+}
+
+a{
+	color:#33691e;
+	font-weight: bold;
+}
